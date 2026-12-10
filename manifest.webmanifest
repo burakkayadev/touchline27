@@ -1,0 +1,30 @@
+{
+  "name": "TOUCHLINE 27",
+  "short_name": "TOUCHLINE 27",
+  "description": "TOUCHLINE 27 — football manager",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#1B2030",
+  "theme_color": "#1B2030",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "landscape"
+}

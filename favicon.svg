@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TOUCHLINE 27">
+  <defs>
+    <linearGradient id="br" x1="18%" y1="0%" x2="82%" y2="100%">
+      <stop offset="0%" stop-color="#F4F1EA"/><stop offset="50%" stop-color="#E4DFD4"/><stop offset="100%" stop-color="#B9B2A4"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="13" fill="#1B2030"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="11.5" fill="none" stroke="#F4F1EA" stroke-opacity=".38" stroke-width="1.5"/>
+  <g transform="translate(14.5 6.5) scale(0.1667)">
+    <path d="M 100 4 L 108 4 L 108 134 C 108 145 104 156 97 164 L 36 224 L 91 224 L 91 239 L 5 239 L 5 233 L 75 162 C 86 150 90 139 90 128 C 90 112 78 101 58 101 C 39 101 27 113 25 136 L 9 136 C 11 103 31 86 59 86 C 78 86 92 94 100 107 Z" fill="url(#br)" stroke="url(#br)" stroke-width="6"/>
+    <path d="M 100 174 L 108 164 L 108 303 L 100 303 Z" fill="url(#br)" stroke="url(#br)" stroke-width="6"/>
+    <path d="M 117 88 L 204 88 L 124 239 L 117 239 L 117 212 L 175 104 L 117 104 Z" fill="url(#br)" stroke="url(#br)" stroke-width="6"/>
+  </g>
+</svg>
