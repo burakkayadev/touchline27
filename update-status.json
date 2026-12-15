@@ -1,0 +1,29 @@
+{
+  "brandName": "TOUCHLINE 27",
+  "edition": "27",
+  "season": "2026/27",
+  "startYear": 2026,
+  "activeLeagues": 14,
+  "leagueFullName": "Trendyol Süper Lig",
+  "leagueSponsor": "Trendyol",
+  "lastCheckAt": "2026-12-06T04:50:43.910Z",
+  "nextCheckAt": "2027-01-05T04:50:43.910Z",
+  "status": "up-to-date",
+  "healthOk": null,
+  "schedulerName": "TOUCHLINE27-Aylik-Guncelleme",
+  "changes": {
+    "seasonChanged": false,
+    "sponsorChanged": false,
+    "detectedSponsor": "Trendyol Süper Lig",
+    "sponsorUpdates": [],
+    "refreshedLeagues": [],
+    "addedPlayers": [],
+    "removedPlayers": [],
+    "transferredPlayers": [],
+    "kitUpdates": [],
+    "appliedKitUpdates": 0,
+    "crestUpdates": [],
+    "logoUpdates": [],
+    "newPhotos": []
+  }
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B0E15">
+  <title>Dosya doğrulama | TOUCHLINE 27</title>
+  <meta name="description" content="TOUCHLINE 27 indirme dosyalarının boyutu, SHA-256 özeti ve Windows SmartScreen uyarısı.">
+  <link rel="canonical" href="https://touchline27.com/dogrula/">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/page.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="28" height="28">TOUCHLINE 27</a>
+    <a class="btn primary" href="/oyna/">Tarayıcıda oyna</a>
+  </header>
+  <main>
+    <article class="card">
+      <h1>İndirme dosyalarını doğrula</h1>
+      <p class="lead">İndirdiğin dosyanın değişmediğini SHA-256 özetiyle kontrol edebilirsin. Bu liste her yayında GitHub'daki son sürümden otomatik üretilir.</p>
+      <table>
+        <thead><tr><th>Dosya</th><th>Boyut</th><th>SHA-256</th></tr></thead>
+        <tbody id="dl-rows">
+          <!-- DL_ROWS: yayın betiği (scripts/deploy-cloudflare.mjs) bu satırı GitHub'daki gerçek değerlerle değiştirir -->
+          <tr><td colspan="3">Değerler yayın sırasında eklenir.</td></tr>
+        </tbody>
+      </table>
+      <h2>Windows'ta nasıl kontrol edilir</h2>
+      <p>Dosyanın olduğu klasörde PowerShell aç ve şunu yaz: <code>Get-FileHash .\TOUCHLINE27-Setup.exe</code>. Çıkan değer yukarıdakiyle aynıysa dosya sağlamdır.</p>
+      <h2>"Windows bilgisayarınızı korudu" uyarısı</h2>
+      <p>Kurulum dosyası ücretli bir kod imzalama sertifikasıyla imzalanmadığı için Windows SmartScreen ilk açılışta "bilinmeyen yayıncı" uyarısı gösterebilir. Özet değeri tutuyorsa <b>Ek bilgi</b> › <b>Yine de çalıştır</b> ile devam edebilirsin. Emin değilsen oyunu kurulum yapmadan tarayıcıda oynayabilirsin.</p>
+    </article>
+  </main>
+  <footer>
+    <a href="/">Ana sayfa</a><a href="/gizlilik/">Gizlilik</a><a href="/iletisim/">İletişim</a><a href="/krediler/">Krediler ve lisanslar</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# TOUCHLINE 27 — arama motoru kuralları
+User-agent: *
+Allow: /
+Disallow: /oyna/
+
+Sitemap: https://touchline27.com/sitemap.xml

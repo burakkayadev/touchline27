@@ -1,0 +1,3646 @@
+{
+  "gs": {
+    "name": "Okan Buruk",
+    "nat": "TUR",
+    "style": "Topa Sahip Olma",
+    "wiki": "Okan Buruk",
+    "photo": "managers/gs.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fb": {
+    "name": "Emre Belözoğlu",
+    "nat": "TUR",
+    "style": "Topa Sahip Olma",
+    "wiki": "Emre Belözoğlu",
+    "photo": "managers/fb.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "bjk": {
+    "name": "Vincenzo Italiano",
+    "nat": "ITA",
+    "style": "Gegenpress",
+    "wiki": "Vincenzo Italiano",
+    "photo": "managers/bjk.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ts": {
+    "name": "Thomas Reis",
+    "nat": "DEU",
+    "style": "Dengeli",
+    "wiki": "Thomas Reis",
+    "photo": "managers/ts.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ibfk": {
+    "name": "Nuri Şahin",
+    "nat": "DEU",
+    "style": "Kontratak",
+    "wiki": "Nuri Şahin",
+    "photo": "managers/ibfk.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "sam": {
+    "name": "Nenad Bjelica",
+    "nat": "HRV",
+    "style": "Topa Sahip Olma",
+    "wiki": "Nenad Bjelica",
+    "photo": "managers/sam.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "goz": {
+    "name": "Stanimir Stoilov",
+    "nat": "BGR",
+    "style": "Dengeli",
+    "wiki": "Stanimir Stoilov",
+    "photo": "managers/goz.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eyp": {
+    "name": "Mustafa Dalcı",
+    "nat": "TUR",
+    "style": "Kontratak",
+    "wiki": "Mustafa Dalcı",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "kas": {
+    "name": "Alfred Schreuder",
+    "nat": "NLD",
+    "style": "Kontratak",
+    "wiki": "Alfred Schreuder",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "kon": {
+    "name": "İlhan Palut",
+    "nat": "TUR",
+    "style": "Topa Sahip Olma",
+    "wiki": "İlhan Palut",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "aln": {
+    "name": "Uğur Uçar",
+    "nat": "TUR",
+    "style": "Kanat Oyunu",
+    "wiki": "Uğur Uçar",
+    "photo": "managers/aln.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "gfk": {
+    "name": "Volkan Demirel",
+    "nat": "TUR",
+    "style": "Kontratak",
+    "wiki": "Volkan Demirel",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "riz": {
+    "name": "Recep Uçar",
+    "nat": "TUR",
+    "style": "Kontratak",
+    "wiki": "Recep Uçar",
+    "photo": "managers/riz.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "gen": {
+    "name": "Bernd Storck",
+    "nat": "DEU",
+    "style": "Gegenpress",
+    "wiki": "Bernd Storck",
+    "photo": "managers/gen.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "koc": {
+    "name": "Selçuk İnan",
+    "nat": "TUR",
+    "style": "Kanat Oyunu",
+    "wiki": "Selçuk İnan",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "erz": {
+    "name": "Serkan Özbalta",
+    "nat": "TUR",
+    "style": "Dengeli",
+    "wiki": "Serkan Özbalta",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "amed": {
+    "name": "Besnik Hasi",
+    "nat": "YUG",
+    "style": "Topa Sahip Olma",
+    "wiki": "Besnik Hasi",
+    "photo": "managers/amed.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "cor": {
+    "name": "Burak Yılmaz",
+    "nat": "TUR",
+    "style": "Gegenpress",
+    "wiki": "Burak Yılmaz",
+    "photo": "managers/cor.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger2_hertha": {
+    "name": "Stefan Leitl",
+    "nat": "DEU",
+    "style": "Kanat Oyunu",
+    "wiki": "Stefan Leitl",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ger2_bielefeld": {
+    "name": "Oliver Kirch",
+    "nat": "DEU",
+    "style": "Topa Sahip Olma",
+    "wiki": "Oliver Kirch",
+    "photo": "managers/ger2_bielefeld.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger2_bochum": {
+    "name": "Uwe Rösler",
+    "nat": "DEU",
+    "style": "Topa Sahip Olma",
+    "wiki": "Uwe Rösler",
+    "photo": "managers/ger2_bochum.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger2_braun_schweig": {
+    "name": "Lars Kornetka",
+    "nat": null,
+    "style": "Dengeli",
+    "wiki": "Lars Kornetka",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ger2_cottbus": {
+    "name": "Claus-Dieter Wollitz",
+    "nat": "DEU",
+    "style": "Kanat Oyunu",
+    "wiki": "Claus-Dieter Wollitz",
+    "photo": "managers/ger2_cottbus.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger2_darmstadt": {
+    "name": "Florian Kohfeldt",
+    "nat": "DEU",
+    "style": "Gegenpress",
+    "wiki": "Florian Kohfeldt",
+    "photo": "managers/ger2_darmstadt.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger2_dresden": {
+    "name": "Thomas Stamm",
+    "nat": "CHE",
+    "style": "Kontratak",
+    "wiki": "Thomas Stamm",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ger2_furth": {
+    "name": "Heiko Vogel",
+    "nat": "DEU",
+    "style": "Topa Sahip Olma",
+    "wiki": "Heiko Vogel",
+    "photo": "managers/ger2_furth.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger2_hannover": {
+    "name": "Sandro Wagner",
+    "nat": "DEU",
+    "style": "Dengeli",
+    "wiki": "Sandro Wagner",
+    "photo": "managers/ger2_hannover.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger2_heidenheim": {
+    "name": "Frank Schmidt",
+    "nat": "DEU",
+    "style": "Dengeli",
+    "wiki": "Frank Schmidt (footballer)",
+    "photo": "managers/ger2_heidenheim.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger2_kaiserslautern": {
+    "name": "Torsten Lieberknecht",
+    "nat": "DEU",
+    "style": "Kontratak",
+    "wiki": "Torsten Lieberknecht",
+    "photo": "managers/ger2_kaiserslautern.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger2_karlsruhe": {
+    "name": "Maximilian Senft",
+    "nat": "AUT",
+    "style": "Kontratak",
+    "wiki": "Maximilian Senft",
+    "photo": "managers/ger2_karlsruhe.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger2_kiel": {
+    "name": "Michél Kniat",
+    "nat": null,
+    "style": "Kontratak",
+    "wiki": "Michél Kniat",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ger2_magdeburg": {
+    "name": "Petrik Sander",
+    "nat": "DEU",
+    "style": "Dengeli",
+    "wiki": "Petrik Sander",
+    "photo": "managers/ger2_magdeburg.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger2_nurnberg": {
+    "name": "Miroslav Klose",
+    "nat": "DEU",
+    "style": "Dengeli",
+    "wiki": "Miroslav Klose",
+    "photo": "managers/ger2_nurnberg.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger2_osnabruck": {
+    "name": "Timo Schultz",
+    "nat": "DEU",
+    "style": "Topa Sahip Olma",
+    "wiki": "Timo Schultz",
+    "photo": "managers/ger2_osnabruck.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger2_st_pauli": {
+    "name": "Marcel Rapp",
+    "nat": "DEU",
+    "style": "Kanat Oyunu",
+    "wiki": "Marcel Rapp",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ger2_wolfsburg": {
+    "name": "Leon Schneider",
+    "nat": "GER",
+    "style": "Topa Sahip Olma",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "ger_augsburg": {
+    "name": "Manuel Baum",
+    "nat": "DEU",
+    "style": "Gegenpress",
+    "wiki": "Manuel Baum",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ger_berlin": {
+    "name": "Jess Thorup",
+    "nat": "DNK",
+    "style": "Topa Sahip Olma",
+    "wiki": "Jess Thorup",
+    "photo": "managers/ger_berlin.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger_bremen": {
+    "name": "Daniel Thioune",
+    "nat": "DEU",
+    "style": "Topa Sahip Olma",
+    "wiki": "Daniel Thioune",
+    "photo": "managers/ger_bremen.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger_dortmund": {
+    "name": "Niko Kovač",
+    "nat": "HRV",
+    "style": "Kontratak",
+    "wiki": "Niko Kovač",
+    "photo": "managers/ger_dortmund.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger_elversberg": {
+    "name": "Vincent Wagner",
+    "nat": "DEU",
+    "style": "Gegenpress",
+    "wiki": "Vincent Wagner",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ger_frankfurt": {
+    "name": "Adi Hütter",
+    "nat": "AUT",
+    "style": "Kanat Oyunu",
+    "wiki": "Adi Hütter",
+    "photo": "managers/ger_frankfurt.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger_freiburg": {
+    "name": "Julian Schuster",
+    "nat": "DEU",
+    "style": "Dengeli",
+    "wiki": "Julian Schuster",
+    "photo": "managers/ger_freiburg.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger_gladbach": {
+    "name": "Alexander Blessin",
+    "nat": "DEU",
+    "style": "Kontratak",
+    "wiki": "Alexander Blessin",
+    "photo": "managers/ger_gladbach.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger_hamburg": {
+    "name": "Merlin Polzin",
+    "nat": "DEU",
+    "style": "Kontratak",
+    "wiki": "Merlin Polzin",
+    "photo": "managers/ger_hamburg.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger_hoffenheim": {
+    "name": "Christian Ilzer",
+    "nat": "AUT",
+    "style": "Topa Sahip Olma",
+    "wiki": "Christian Ilzer",
+    "photo": "managers/ger_hoffenheim.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger_koln": {
+    "name": "René Wagner",
+    "nat": "DEU",
+    "style": "Dengeli",
+    "wiki": "René Wagner (football coach)",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ger_leipzig": {
+    "name": "Martín Demichelis",
+    "nat": "ARG",
+    "style": "Topa Sahip Olma",
+    "wiki": "Martín Demichelis",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ger_leverkusen": {
+    "name": "Carles Martínez Novell",
+    "nat": "ESP",
+    "style": "Kanat Oyunu",
+    "wiki": "Carles Martínez Novell",
+    "photo": "managers/ger_leverkusen.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger_mainz": {
+    "name": "Urs Fischer",
+    "nat": "CHE",
+    "style": "Dengeli",
+    "wiki": "Urs Fischer (footballer)",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ger_munich": {
+    "name": "Vincent Kompany",
+    "nat": "BEL",
+    "style": "Kanat Oyunu",
+    "wiki": "Vincent Kompany",
+    "photo": "managers/ger_munich.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger_paderborn": {
+    "name": "Ralf Kettemann",
+    "nat": "DEU",
+    "style": "Kanat Oyunu",
+    "wiki": "Ralf Kettemann",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ger_schalke": {
+    "name": "Miron Muslić",
+    "nat": "AUT",
+    "style": "Kanat Oyunu",
+    "wiki": "Miron Muslić",
+    "photo": "managers/ger_schalke.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ger_stuttgart": {
+    "name": "Sebastian Hoeneß",
+    "nat": "DEU",
+    "style": "Kontratak",
+    "wiki": "Sebastian Hoeneß",
+    "photo": "managers/ger_stuttgart.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_birmingham": {
+    "name": "Chris Davies",
+    "nat": "GBR",
+    "style": "Topa Sahip Olma",
+    "wiki": "Chris Davies (football coach)",
+    "photo": "managers/eng2_birmingham.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_blackburn_rovers": {
+    "name": "Tony Mowbray",
+    "nat": "GBR",
+    "style": "Kanat Oyunu",
+    "wiki": "Tony Mowbray",
+    "photo": "managers/eng2_blackburn_rovers.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_bolton_wanderers": {
+    "name": "Steven Schumacher",
+    "nat": "GBR",
+    "style": "Gegenpress",
+    "wiki": "Steven Schumacher",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "eng2_bristol": {
+    "name": "Michael Skubala",
+    "nat": "GBR",
+    "style": "Topa Sahip Olma",
+    "wiki": "Michael Skubala",
+    "photo": "managers/eng2_bristol.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_burnley": {
+    "name": "Fabio Celestini",
+    "nat": "CHE",
+    "style": "Gegenpress",
+    "wiki": "Fabio Celestini",
+    "photo": "managers/eng2_burnley.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_cardiff": {
+    "name": "Brian Barry-Murphy",
+    "nat": "IRL",
+    "style": "Gegenpress",
+    "wiki": "Brian Barry-Murphy",
+    "photo": "managers/eng2_cardiff.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_charlton_athletic": {
+    "name": "Nathan Jones",
+    "nat": "GBR",
+    "style": "Kontratak",
+    "wiki": "Nathan Jones (Welsh footballer)",
+    "photo": "managers/eng2_charlton_athletic.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_derby_county": {
+    "name": "John Eustace",
+    "nat": "GBR",
+    "style": "Kanat Oyunu",
+    "wiki": "John Eustace",
+    "photo": "managers/eng2_derby_county.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_lincoln": {
+    "name": "Owen Bennett",
+    "nat": "ENG",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "eng2_middlesbrough": {
+    "name": "Kim Hellberg",
+    "nat": "SWE",
+    "style": "Kanat Oyunu",
+    "wiki": "Kim Hellberg",
+    "photo": "managers/eng2_middlesbrough.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_millwall": {
+    "name": "Alex Neil",
+    "nat": "GBR",
+    "style": "Topa Sahip Olma",
+    "wiki": "Alex Neil (footballer)",
+    "photo": "managers/eng2_millwall.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_norwich": {
+    "name": "Philippe Clement",
+    "nat": "BEL",
+    "style": "Kanat Oyunu",
+    "wiki": "Philippe Clement",
+    "photo": "managers/eng2_norwich.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_portsmouth": {
+    "name": "John Mousinho",
+    "nat": "GBR",
+    "style": "Kontratak",
+    "wiki": "John Mousinho",
+    "photo": "managers/eng2_portsmouth.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_preston_north_end": {
+    "name": "Graham Alexander",
+    "nat": "GBR",
+    "style": "Dengeli",
+    "wiki": "Graham Alexander",
+    "photo": "managers/eng2_preston_north_end.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_london": {
+    "name": "Julien Stéphan",
+    "nat": "FRA",
+    "style": "Dengeli",
+    "wiki": "Julien Stéphan",
+    "photo": "managers/eng2_london.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_sheffield_united": {
+    "name": "Chris Wilder",
+    "nat": "GBR",
+    "style": "Kanat Oyunu",
+    "wiki": "Chris Wilder",
+    "photo": "managers/eng2_sheffield_united.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_southampton": {
+    "name": "Tonda Eckert",
+    "nat": "DEU",
+    "style": "Dengeli",
+    "wiki": "Tonda Eckert",
+    "photo": "managers/eng2_southampton.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_stoke_on_trent": {
+    "name": "Mark Robins",
+    "nat": "GBR",
+    "style": "Kontratak",
+    "wiki": "Mark Robins",
+    "photo": "managers/eng2_stoke_on_trent.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_swansea": {
+    "name": "Freyr Alexandersson",
+    "nat": "ISL",
+    "style": "Dengeli",
+    "wiki": "Freyr Alexandersson",
+    "photo": "managers/eng2_swansea.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_watford": {
+    "name": "Edward Iordănescu",
+    "nat": "ROU",
+    "style": "Gegenpress",
+    "wiki": "Edward Iordănescu",
+    "photo": "managers/eng2_watford.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_west_bromwich_albi": {
+    "name": "James Morrison",
+    "nat": "GBR",
+    "style": "Gegenpress",
+    "wiki": "James Morrison (footballer)",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "eng2_west_ham_united": {
+    "name": "Scott Parker",
+    "nat": "GBR",
+    "style": "Kanat Oyunu",
+    "wiki": "Scott Parker",
+    "photo": "managers/eng2_west_ham_united.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_wolverhampton_wand": {
+    "name": "César Peixoto",
+    "nat": "PRT",
+    "style": "Kanat Oyunu",
+    "wiki": "César Peixoto",
+    "photo": "managers/eng2_wolverhampton_wand.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng2_wrexham": {
+    "name": "Phil Parkinson",
+    "nat": "GBR",
+    "style": "Kontratak",
+    "wiki": "Phil Parkinson",
+    "photo": "managers/eng2_wrexham.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ned_ado_den_haag": {
+    "name": "Maurice Steijn",
+    "nat": "NLD",
+    "style": "Gegenpress",
+    "wiki": "Maurice Steijn",
+    "photo": "managers/ned_ado_den_haag.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ned_ajax": {
+    "name": "Míchel",
+    "nat": "ESP",
+    "style": "Gegenpress",
+    "wiki": "Míchel (footballer, born 1975)",
+    "photo": "managers/ned_ajax.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ned_az": {
+    "name": "Lee-Roy Echteld",
+    "nat": "NLD",
+    "style": "Kontratak",
+    "wiki": "Lee-Roy Echteld",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ned_cambuur": {
+    "name": "Johan Plat",
+    "nat": "NLD",
+    "style": "Kanat Oyunu",
+    "wiki": "Johan Plat",
+    "photo": "managers/ned_cambuur.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ned_excelsior": {
+    "name": "Jaime Gomez",
+    "nat": null,
+    "style": "Kontratak",
+    "wiki": "Jaime Gomez",
+    "photo": "managers/ned_excelsior.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ned_feyenoord": {
+    "name": "Giovanni van Bronckhorst",
+    "nat": "NLD",
+    "style": "Dengeli",
+    "wiki": "Giovanni van Bronckhorst",
+    "photo": "managers/ned_feyenoord.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ned_fortuna_sittard": {
+    "name": "Danny Buijs",
+    "nat": "NLD",
+    "style": "Gegenpress",
+    "wiki": "Danny Buijs",
+    "photo": "managers/ned_fortuna_sittard.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ned_go_ahead_eagles": {
+    "name": "Joseph Oosting",
+    "nat": "NLD",
+    "style": "Topa Sahip Olma",
+    "wiki": "Joseph Oosting",
+    "photo": "managers/ned_go_ahead_eagles.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ned_groningen": {
+    "name": "Dick Lukkien",
+    "nat": "NLD",
+    "style": "Kontratak",
+    "wiki": "Dick Lukkien",
+    "photo": "managers/ned_groningen.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ned_heerenveen": {
+    "name": "Robin Veldman",
+    "nat": "NLD",
+    "style": "Kontratak",
+    "wiki": "Robin Veldman",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ned_n_e_c": {
+    "name": "Dick Schreuder",
+    "nat": "NLD",
+    "style": "Topa Sahip Olma",
+    "wiki": "Dick Schreuder",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ned_pec_zwolle": {
+    "name": "Alex Pastoor",
+    "nat": "NLD",
+    "style": "Kontratak",
+    "wiki": "Alex Pastoor",
+    "photo": "managers/ned_pec_zwolle.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ned_psv": {
+    "name": "Peter Bosz",
+    "nat": "NLD",
+    "style": "Gegenpress",
+    "wiki": "Peter Bosz",
+    "photo": "managers/ned_psv.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ned_sparta_rotterdam": {
+    "name": "Rogier Meijer",
+    "nat": "NLD",
+    "style": "Gegenpress",
+    "wiki": "Rogier Meijer",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ned_telstar": {
+    "name": "Henk Brugge",
+    "nat": "NLD",
+    "style": "Gegenpress",
+    "wiki": "Henk Brugge",
+    "photo": "managers/ned_telstar.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ned_twente": {
+    "name": "John van den Brom",
+    "nat": "NLD",
+    "style": "Kontratak",
+    "wiki": "John van den Brom",
+    "photo": "managers/ned_twente.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ned_utrecht": {
+    "name": "Mark Otten",
+    "nat": "NLD",
+    "style": "Kanat Oyunu",
+    "wiki": "Mark Otten",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ned_willem_ii": {
+    "name": "Jurgen Streppel",
+    "nat": "NLD",
+    "style": "Topa Sahip Olma",
+    "wiki": "Jurgen Streppel",
+    "photo": "managers/ned_willem_ii.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "gerw_berlin": {
+    "name": "Marie-Louise Eta",
+    "nat": "DEU",
+    "style": "Topa Sahip Olma",
+    "wiki": "Marie-Louise Eta",
+    "rev": "2026-11-26T23:46:42Z",
+    "photo": "managers/gerw_berlin.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "gerw_bremen": {
+    "name": "Friederike Kromp",
+    "nat": null,
+    "style": "Dengeli",
+    "wiki": "Friederike Kromp",
+    "rev": "2026-12-01T21:24:43Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "gerw_frankfurt": {
+    "name": "Niko Arnautis",
+    "nat": "DEU",
+    "style": "Dengeli",
+    "wiki": "Niko Arnautis",
+    "rev": "2026-11-26T09:05:03Z",
+    "photo": "managers/gerw_frankfurt.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "gerw_freiburg": {
+    "name": "Marco Konrad",
+    "nat": "DEU",
+    "style": "Dengeli",
+    "wiki": "Marco Konrad",
+    "rev": "2026-11-26T15:17:45Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "gerw_hamburg": {
+    "name": "Liése Brancão",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Liése Brancão",
+    "rev": "2026-11-26T15:19:54Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "gerw_hoffenheim": {
+    "name": "Eva-Maria Virsinger",
+    "nat": null,
+    "style": "Topa Sahip Olma",
+    "wiki": "Eva-Maria Virsinger",
+    "rev": "2026-11-26T19:25:41Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "gerw_koln": {
+    "name": "Britta Carlson",
+    "nat": "DEU",
+    "style": "Kontratak",
+    "wiki": "Britta Carlson",
+    "rev": "2026-11-26T19:25:43Z",
+    "photo": "managers/gerw_koln.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "gerw_leipzig": {
+    "name": "Jonas Stephan",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Jonas Stephan",
+    "rev": "2026-11-26T23:05:05Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "gerw_leverkusen": {
+    "name": "Roberto Pätzold",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Roberto Pätzold",
+    "rev": "2026-11-26T15:19:58Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "gerw_mainz": {
+    "name": "Florian Kästner",
+    "nat": null,
+    "style": "Dengeli",
+    "wiki": "Florian Kästner",
+    "rev": "2026-12-01T22:25:11Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "gerw_munich": {
+    "name": "José Barcala",
+    "nat": "ESP",
+    "style": "Dengeli",
+    "wiki": "José Barcala",
+    "rev": "2026-11-26T06:10:02Z",
+    "photo": "managers/gerw_munich.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "gerw_nurnberg": {
+    "name": "Omar Adlani",
+    "nat": null,
+    "style": "Gegenpress",
+    "wiki": "Omar Adlani",
+    "rev": "2026-11-26T22:05:41Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "gerw_stuttgart": {
+    "name": "Heiko Gerber",
+    "nat": "DEU",
+    "style": "Topa Sahip Olma",
+    "wiki": "Heiko Gerber",
+    "rev": "2026-11-26T23:34:43Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "gerw_wolfsburg": {
+    "name": "Stephan Lerch",
+    "nat": "DEU",
+    "style": "Gegenpress",
+    "wiki": "Stephan Lerch",
+    "rev": "2026-11-26T15:17:47Z",
+    "photo": "managers/gerw_wolfsburg.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp_alaves": {
+    "name": "Quique Sánchez Flores",
+    "nat": "ESP",
+    "style": "Dengeli",
+    "wiki": "Quique Sánchez Flores",
+    "photo": "managers/esp_alaves.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp_athletic_bilbao": {
+    "name": "Edin Terzić",
+    "nat": "HRV",
+    "style": "Kontratak",
+    "wiki": "Edin Terzić",
+    "photo": "managers/esp_athletic_bilbao.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp_atletico_madrid": {
+    "name": "Diego Simeone",
+    "nat": "ARG",
+    "style": "Topa Sahip Olma",
+    "wiki": "Diego Simeone",
+    "photo": "managers/esp_atletico_madrid.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp_barcelona": {
+    "name": "Hansi Flick",
+    "nat": "DEU",
+    "style": "Kanat Oyunu",
+    "wiki": "Hansi Flick",
+    "photo": "managers/esp_barcelona.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp_celta_vigo": {
+    "name": "Claudio Giráldez",
+    "nat": "ESP",
+    "style": "Kontratak",
+    "wiki": "Claudio Giráldez",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "esp_deportivo_a_coruna": {
+    "name": "Antonio Hidalgo",
+    "nat": "ESP",
+    "style": "Dengeli",
+    "wiki": "Antonio Hidalgo (footballer, born 1979)",
+    "photo": "managers/esp_deportivo_a_coruna.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp_elche": {
+    "name": "Martín Anselmi",
+    "nat": "ARG",
+    "style": "Dengeli",
+    "wiki": "Martín Anselmi",
+    "photo": "managers/esp_elche.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp_espanyol": {
+    "name": "Eder Sarabia",
+    "nat": "ESP",
+    "style": "Gegenpress",
+    "wiki": "Eder Sarabia",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "esp_getafe": {
+    "name": "José Bordalás",
+    "nat": "ESP",
+    "style": "Gegenpress",
+    "wiki": "José Bordalás",
+    "photo": "managers/esp_getafe.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp_levante": {
+    "name": "Alejandro Pérez",
+    "nat": "ESP",
+    "style": "Kontratak",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "esp_malaga": {
+    "name": "Juan Francisco Funes",
+    "nat": "ESP",
+    "style": "Gegenpress",
+    "wiki": "Juan Francisco Funes",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "esp_osasuna": {
+    "name": "Jagoba Arrasate",
+    "nat": "ESP",
+    "style": "Topa Sahip Olma",
+    "wiki": "Jagoba Arrasate",
+    "photo": "managers/esp_osasuna.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp_racing_santander": {
+    "name": "José Alberto",
+    "nat": "ESP",
+    "style": "Kanat Oyunu",
+    "wiki": "José Alberto (footballer)",
+    "photo": "managers/esp_racing_santander.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp_rayo_vallecano": {
+    "name": "Beñat San José",
+    "nat": "ESP",
+    "style": "Kanat Oyunu",
+    "wiki": "Beñat San José",
+    "photo": "managers/esp_rayo_vallecano.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp_real_betis": {
+    "name": "Manuel Pellegrini",
+    "nat": "CHL",
+    "style": "Dengeli",
+    "wiki": "Manuel Pellegrini",
+    "photo": "managers/esp_real_betis.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp_real_madrid": {
+    "name": "José Mourinho",
+    "nat": "PRT",
+    "style": "Topa Sahip Olma",
+    "wiki": "José Mourinho",
+    "photo": "managers/esp_real_madrid.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp_real_sociedad": {
+    "name": "Pellegrino Matarazzo",
+    "nat": "USA",
+    "style": "Gegenpress",
+    "wiki": "Pellegrino Matarazzo",
+    "photo": "managers/esp_real_sociedad.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp_sevilla": {
+    "name": "Luis García Plaza",
+    "nat": "ESP",
+    "style": "Dengeli",
+    "wiki": "Luis García (footballer, born 1972)",
+    "photo": "managers/esp_sevilla.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp_valencia": {
+    "name": "Javier Aguirre",
+    "nat": "MEX",
+    "style": "Dengeli",
+    "wiki": "Javier Aguirre",
+    "photo": "managers/esp_valencia.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp_villarreal": {
+    "name": "Iñigo Pérez",
+    "nat": "ESP",
+    "style": "Topa Sahip Olma",
+    "wiki": "Iñigo Pérez",
+    "photo": "managers/esp_villarreal.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "espw_alaves": {
+    "name": "Andrea Esteban Catalán",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Andrea Esteban Catalán",
+    "rev": "2026-11-26T20:49:37Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "espw_athletic_club": {
+    "name": "Javi Lerga",
+    "nat": null,
+    "style": "Kontratak",
+    "wiki": "Javi Lerga",
+    "rev": "2026-11-26T15:09:26Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "espw_atletico_madrid": {
+    "name": "David González",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "David González (football manager)",
+    "rev": "2026-11-26T17:01:13Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "espw_badalona_women": {
+    "name": "Ana Junyent",
+    "nat": null,
+    "style": "Topa Sahip Olma",
+    "wiki": "Ana Junyent",
+    "rev": "2026-11-26T17:35:59Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "espw_barcelona": {
+    "name": "Pere Romeu",
+    "nat": "ESP",
+    "style": "Gegenpress",
+    "wiki": "Pere Romeu",
+    "rev": "2026-12-01T01:24:45Z",
+    "photo": "managers/espw_barcelona.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "espw_deportivo_abanca": {
+    "name": "Fran Alonso",
+    "nat": "ESP",
+    "style": "Dengeli",
+    "wiki": "Fran Alonso",
+    "rev": "2026-11-26T20:31:04Z",
+    "photo": "managers/espw_deportivo_abanca.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "espw_eibar": {
+    "name": "Pablo García",
+    "nat": "ESP",
+    "style": "Gegenpress",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "espw_espanyol": {
+    "name": "Sara Monforte",
+    "nat": "ESP",
+    "style": "Kontratak",
+    "wiki": "Sara Monforte",
+    "rev": "2026-11-26T15:09:28Z",
+    "photo": "managers/espw_espanyol.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "espw_granada": {
+    "name": "Irene Ferreras",
+    "nat": null,
+    "style": "Topa Sahip Olma",
+    "wiki": "Irene Ferreras",
+    "rev": "2026-11-26T18:13:05Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "espw_logrono_united": {
+    "name": "Héctor Blanco",
+    "nat": null,
+    "style": "Dengeli",
+    "wiki": "Héctor Blanco",
+    "rev": "2026-11-26T20:56:42Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "espw_madrid_cff": {
+    "name": "Victor Alba",
+    "nat": null,
+    "style": "Gegenpress",
+    "wiki": "Victor Alba",
+    "rev": "2026-11-26T20:08:54Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "espw_real_madrid": {
+    "name": "Pau Quesada",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Pau Quesada",
+    "rev": "2026-11-26T21:16:52Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "espw_real_sociedad": {
+    "name": "Gorka Álvarez",
+    "nat": null,
+    "style": "Topa Sahip Olma",
+    "wiki": "Gorka Álvarez",
+    "rev": "2026-11-26T17:02:07Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "espw_sevilla": {
+    "name": "David Losada",
+    "nat": null,
+    "style": "Gegenpress",
+    "wiki": "David Losada Andana (football manager)",
+    "rev": "2026-11-26T17:10:37Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "espw_tenerife": {
+    "name": "Claudia Sánchez",
+    "nat": "ESP",
+    "style": "Dengeli",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "espw_valencia": {
+    "name": "Lucas Piccinato",
+    "nat": null,
+    "style": "Gegenpress",
+    "wiki": "Lucas Piccinato",
+    "rev": "2026-11-26T14:44:26Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "fra_angers": {
+    "name": "Yanis Laurent",
+    "nat": "FRA",
+    "style": "Kontratak",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "fra_auxerre": {
+    "name": "Hugo Laurent",
+    "nat": "FRA",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "fra_brest": {
+    "name": "Aleksandr Sednyov",
+    "nat": "BLR",
+    "style": "Topa Sahip Olma",
+    "wiki": "Aleksandr Sednyov",
+    "photo": "managers/fra_brest.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fra_le_havre": {
+    "name": "Hugo Bernard",
+    "nat": "FRA",
+    "style": "Kontratak",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "fra_le_mans": {
+    "name": "Patrick Videira",
+    "nat": "FRA",
+    "style": "Dengeli",
+    "wiki": "Patrick Videira",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "fra_lens": {
+    "name": "Yanis Martin",
+    "nat": "FRA",
+    "style": "Kontratak",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "fra_lille": {
+    "name": "Davide Ancelotti",
+    "nat": "ITA",
+    "style": "Gegenpress",
+    "wiki": "Davide Ancelotti",
+    "photo": "managers/fra_lille.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fra_lorient": {
+    "name": "Alexandre Dujeux",
+    "nat": "FRA",
+    "style": "Topa Sahip Olma",
+    "wiki": "Alexandre Dujeux",
+    "photo": "managers/fra_lorient.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fra_lyon": {
+    "name": "Carlos Vicens",
+    "nat": "ESP",
+    "style": "Kanat Oyunu",
+    "wiki": "Carlos Vicens",
+    "photo": "managers/fra_lyon.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fra_marseille": {
+    "name": "Bruno Génésio",
+    "nat": "FRA",
+    "style": "Topa Sahip Olma",
+    "wiki": "Bruno Génésio",
+    "photo": "managers/fra_marseille.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fra_monaco": {
+    "name": "Filipe Luís",
+    "nat": "BRA",
+    "style": "Gegenpress",
+    "wiki": "Filipe Luís",
+    "photo": "managers/fra_monaco.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fra_nice": {
+    "name": "Lucas Martin",
+    "nat": "FRA",
+    "style": "Topa Sahip Olma",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "fra_paris_fc": {
+    "name": "Liam Rosenior",
+    "nat": "GBR",
+    "style": "Kontratak",
+    "wiki": "Liam Rosenior",
+    "photo": "managers/fra_paris_fc.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fra_paris_saint_germai": {
+    "name": "Luis Enrique",
+    "nat": "ESP",
+    "style": "Gegenpress",
+    "wiki": "Luis Enrique",
+    "photo": "managers/fra_paris_saint_germai.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fra_rennes": {
+    "name": "Franck Haise",
+    "nat": "FRA",
+    "style": "Gegenpress",
+    "wiki": "Franck Haise",
+    "photo": "managers/fra_rennes.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fra_strasbourg": {
+    "name": "Nolan Laurent",
+    "nat": "FRA",
+    "style": "Topa Sahip Olma",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "fra_toulouse": {
+    "name": "Jens Berthel Askou",
+    "nat": "DNK",
+    "style": "Gegenpress",
+    "wiki": "Jens Berthel Askou",
+    "photo": "managers/fra_toulouse.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fra_troyes": {
+    "name": "Nolan Martin",
+    "nat": "FRA",
+    "style": "Dengeli",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "fra2_annecy": {
+    "name": "Laurent Guyot",
+    "nat": "FRA",
+    "style": "Dengeli",
+    "wiki": "Laurent Guyot",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "fra2_boulogne": {
+    "name": "Théo Bernard",
+    "nat": "FRA",
+    "style": "Topa Sahip Olma",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "fra2_clermont": {
+    "name": "David Guion",
+    "nat": "FRA",
+    "style": "Dengeli",
+    "wiki": "David Guion",
+    "photo": "managers/fra2_clermont.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fra2_dijon": {
+    "name": "Baptiste Ridira",
+    "nat": null,
+    "style": "Topa Sahip Olma",
+    "wiki": "Baptiste Ridira",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "fra2_dunkerque": {
+    "name": "Albert Sánchez",
+    "nat": "ESP",
+    "style": "Gegenpress",
+    "wiki": "Albert Sánchez",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "fra2_grenoble": {
+    "name": "Aubin Hueber",
+    "nat": "FRA",
+    "style": "Kanat Oyunu",
+    "wiki": "Aubin Hueber",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "fra2_guingamp": {
+    "name": "Sylvain Ripoll",
+    "nat": "FRA",
+    "style": "Gegenpress",
+    "wiki": "Sylvain Ripoll",
+    "photo": "managers/fra2_guingamp.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fra2_laval": {
+    "name": "Amro Radwan",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Amro Radwan",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "fra2_metz": {
+    "name": "Grégory Proment",
+    "nat": "FRA",
+    "style": "Kanat Oyunu",
+    "wiki": "Grégory Proment",
+    "photo": "managers/fra2_metz.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fra2_montpellier": {
+    "name": "Yannick Chandioux",
+    "nat": null,
+    "style": "Gegenpress",
+    "wiki": "Yannick Chandioux",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "fra2_nancy": {
+    "name": "Oswald Tanchot",
+    "nat": "FRA",
+    "style": "Kanat Oyunu",
+    "wiki": "Oswald Tanchot",
+    "photo": "managers/fra2_nancy.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fra2_nantes": {
+    "name": "Grégory Poirier",
+    "nat": "FRA",
+    "style": "Kontratak",
+    "wiki": "Grégory Poirier",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "fra2_pau": {
+    "name": "Thierry Debès",
+    "nat": "FRA",
+    "style": "Dengeli",
+    "wiki": "Thierry Debès",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "fra2_red_star": {
+    "name": "Damien Perrinelle",
+    "nat": "FRA",
+    "style": "Topa Sahip Olma",
+    "wiki": "Damien Perrinelle",
+    "photo": "managers/fra2_red_star.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fra2_reims": {
+    "name": "Nicolas Usaï",
+    "nat": "FRA",
+    "style": "Topa Sahip Olma",
+    "wiki": "Nicolas Usaï",
+    "photo": "managers/fra2_reims.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fra2_rodez": {
+    "name": "Didier Santini",
+    "nat": "FRA",
+    "style": "Dengeli",
+    "wiki": "Didier Santini",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "fra2_saint_etienne": {
+    "name": "Yanis Laurent",
+    "nat": "FRA",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "fra2_sochaux": {
+    "name": "Vincent Hognon",
+    "nat": "FRA",
+    "style": "Topa Sahip Olma",
+    "wiki": "Vincent Hognon",
+    "photo": "managers/fra2_sochaux.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng_arsenal": {
+    "name": "Mikel Arteta",
+    "nat": "ESP",
+    "style": "Kontratak",
+    "wiki": "Mikel Arteta",
+    "photo": "managers/eng_arsenal.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng_aston_villa": {
+    "name": "Unai Emery",
+    "nat": "ESP",
+    "style": "Kontratak",
+    "wiki": "Unai Emery",
+    "photo": "managers/eng_aston_villa.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng_bournemouth": {
+    "name": "Lewis Rezzougui",
+    "nat": null,
+    "style": "Topa Sahip Olma",
+    "wiki": "Lewis Rezzougui",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "eng_brentford": {
+    "name": "Keith Andrews",
+    "nat": "IRL",
+    "style": "Dengeli",
+    "wiki": "Keith Andrews (footballer)",
+    "photo": "managers/eng_brentford.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng_brighton_hove_albi": {
+    "name": "Fabian Hürzeler",
+    "nat": "DEU",
+    "style": "Dengeli",
+    "wiki": "Fabian Hürzeler",
+    "photo": "managers/eng_brighton_hove_albi.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng_chelsea": {
+    "name": "Xabi Alonso",
+    "nat": "ESP",
+    "style": "Dengeli",
+    "wiki": "Xabi Alonso",
+    "photo": "managers/eng_chelsea.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng_coventry": {
+    "name": "Frank Lampard",
+    "nat": "GBR",
+    "style": "Topa Sahip Olma",
+    "wiki": "Frank Lampard",
+    "photo": "managers/eng_coventry.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng_crystal_palace": {
+    "name": "Thomas Frank",
+    "nat": "DNK",
+    "style": "Kontratak",
+    "wiki": "Thomas Frank (football manager)",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "eng_everton": {
+    "name": "David Moyes",
+    "nat": "GBR",
+    "style": "Dengeli",
+    "wiki": "David Moyes",
+    "photo": "managers/eng_everton.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng_fulham": {
+    "name": "Álvaro Arbeloa",
+    "nat": "ESP",
+    "style": "Kanat Oyunu",
+    "wiki": "Álvaro Arbeloa",
+    "photo": "managers/eng_fulham.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng_kingston_upon_hull": {
+    "name": "Sergej Jakirović",
+    "nat": "BIH",
+    "style": "Kontratak",
+    "wiki": "Sergej Jakirović",
+    "photo": "managers/eng_kingston_upon_hull.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng_ipswich_town": {
+    "name": "Gary O'Neil",
+    "nat": "GBR",
+    "style": "Gegenpress",
+    "wiki": "Gary O'Neil",
+    "photo": "managers/eng_ipswich_town.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng_leeds_united": {
+    "name": "Daniel Farke",
+    "nat": "DEU",
+    "style": "Gegenpress",
+    "wiki": "Daniel Farke",
+    "photo": "managers/eng_leeds_united.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng_liverpool": {
+    "name": "Andoni Iraola",
+    "nat": "ESP",
+    "style": "Kontratak",
+    "wiki": "Andoni Iraola",
+    "photo": "managers/eng_liverpool.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng_manchester": {
+    "name": "Enzo Maresca",
+    "nat": "ITA",
+    "style": "Dengeli",
+    "wiki": "Enzo Maresca",
+    "photo": "managers/eng_manchester.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng_manchester_united": {
+    "name": "Mauricio Pochettino",
+    "nat": "ARG",
+    "style": "Dengeli",
+    "wiki": "Mauricio Pochettino",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "eng_newcastle_united": {
+    "name": "Matthias Jaissle",
+    "nat": "DEU",
+    "style": "Dengeli",
+    "wiki": "Matthias Jaissle",
+    "photo": "managers/eng_newcastle_united.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng_nottingham_forest": {
+    "name": "Oliver Glasner",
+    "nat": "AUT",
+    "style": "Kanat Oyunu",
+    "wiki": "Oliver Glasner",
+    "photo": "managers/eng_nottingham_forest.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng_sunderland": {
+    "name": "Régis Le Bris",
+    "nat": "FRA",
+    "style": "Kontratak",
+    "wiki": "Régis Le Bris",
+    "photo": "managers/eng_sunderland.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "eng_tottenham_hotspur": {
+    "name": "Roberto De Zerbi",
+    "nat": "ITA",
+    "style": "Gegenpress",
+    "wiki": "Roberto De Zerbi",
+    "photo": "managers/eng_tottenham_hotspur.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fraw_fleury": {
+    "name": "Antoine Ponroy",
+    "nat": "FRA",
+    "style": "Dengeli",
+    "wiki": "Antoine Ponroy",
+    "rev": "2026-11-26T20:38:28Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "fraw_le_havre": {
+    "name": "Maxime Di Liberto",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Maxime Di Liberto",
+    "rev": "2026-11-26T21:51:52Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "fraw_lens": {
+    "name": "Sarah M'Barek",
+    "nat": "FRA",
+    "style": "Kanat Oyunu",
+    "wiki": "Sarah M'Barek",
+    "rev": "2026-11-26T22:04:08Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "fraw_lyon": {
+    "name": "Jonatan Giráldez",
+    "nat": "ESP",
+    "style": "Kanat Oyunu",
+    "wiki": "Jonatan Giráldez",
+    "rev": "2026-11-30T23:00:08Z",
+    "photo": "managers/fraw_lyon.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fraw_marseille": {
+    "name": "Lucas Dubois",
+    "nat": "FRA",
+    "style": "Kontratak",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "fraw_montpellier": {
+    "name": "Chloé Bernard",
+    "nat": "FRA",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "fraw_nantes": {
+    "name": "Nicolas Chabot",
+    "nat": null,
+    "style": "Dengeli",
+    "wiki": "Nicolas Chabot",
+    "rev": "2026-12-05T09:50:00Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "fraw_paris_fc": {
+    "name": "Sandrine Soubeyrand",
+    "nat": "FRA",
+    "style": "Kontratak",
+    "wiki": "Sandrine Soubeyrand",
+    "rev": "2026-11-26T09:13:03Z",
+    "photo": "managers/fraw_paris_fc.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "fraw_paris_sg": {
+    "name": "Paulo César",
+    "nat": "BRA",
+    "style": "Kanat Oyunu",
+    "wiki": "Paulo César (footballer, born 1978)",
+    "rev": "2026-11-26T15:06:16Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "fraw_saint_malo": {
+    "name": "Roland Jamelot",
+    "nat": null,
+    "style": "Gegenpress",
+    "wiki": "Roland Jamelot",
+    "rev": "2026-11-27T00:00:50Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "fraw_strasbourg": {
+    "name": "Sophie-Margaux Lagandré",
+    "nat": null,
+    "style": "Dengeli",
+    "wiki": "Sophie-Margaux Lagandré",
+    "rev": "2026-11-27T00:00:45Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "fraw_toulouse": {
+    "name": "Lucas Girard",
+    "nat": "FRA",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "por_academico_de_viseu": {
+    "name": "Bruno Pinheiro",
+    "nat": "PRT",
+    "style": "Dengeli",
+    "wiki": "Bruno Pinheiro (football manager)",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "por_alverca": {
+    "name": "Sérgio Ferreira",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Sérgio Ferreira (footballer)",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "por_arouca": {
+    "name": "Vítor Severino",
+    "nat": null,
+    "style": "Gegenpress",
+    "wiki": "Vítor Severino",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "por_benfica": {
+    "name": "Marco Silva",
+    "nat": "PRT",
+    "style": "Gegenpress",
+    "wiki": "Marco Silva",
+    "photo": "managers/por_benfica.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "por_braga": {
+    "name": "Franclim Carvalho",
+    "nat": "PRT",
+    "style": "Gegenpress",
+    "wiki": "Franclim Carvalho",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "por_casa_pia": {
+    "name": "Filipe Coelho",
+    "nat": null,
+    "style": "Topa Sahip Olma",
+    "wiki": "Filipe Coelho (football manager, born 1985)",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "por_estoril_praia": {
+    "name": "Leandro Pires",
+    "nat": "PRT",
+    "style": "Dengeli",
+    "wiki": "Leandro Pires",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "por_estrela_da_amadora": {
+    "name": "Pepa",
+    "nat": "PRT",
+    "style": "Gegenpress",
+    "wiki": "Pepa (footballer)",
+    "photo": "managers/por_estrela_da_amadora.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "por_famalicao": {
+    "name": "Ricardo",
+    "nat": "CPV",
+    "style": "Topa Sahip Olma",
+    "wiki": "Ricardo (footballer, born 1980)",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "por_gil_vicente": {
+    "name": "Luís Pinto",
+    "nat": "PRT",
+    "style": "Kanat Oyunu",
+    "wiki": "Luís Pinto (footballer, born 1989)",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "por_maritimo": {
+    "name": "Mitchell van der Gaag",
+    "nat": "NLD",
+    "style": "Gegenpress",
+    "wiki": "Mitchell van der Gaag",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "por_moreirense": {
+    "name": "Vasco Botelho da Costa",
+    "nat": "PRT",
+    "style": "Kontratak",
+    "wiki": "Vasco Botelho da Costa",
+    "photo": "managers/por_moreirense.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "por_nacional": {
+    "name": "Luan Carlos",
+    "nat": null,
+    "style": "Gegenpress",
+    "wiki": "Luan Carlos",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "por_porto": {
+    "name": "Francesco Farioli",
+    "nat": "ITA",
+    "style": "Topa Sahip Olma",
+    "wiki": "Francesco Farioli",
+    "photo": "managers/por_porto.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "por_rio_ave": {
+    "name": "Vasco Seabra",
+    "nat": "PRT",
+    "style": "Topa Sahip Olma",
+    "wiki": "Vasco Seabra",
+    "photo": "managers/por_rio_ave.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "por_santa_clara": {
+    "name": "Rúben Mendes",
+    "nat": "POR",
+    "style": "Kontratak",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "por_sporting_cp": {
+    "name": "Paulo Fonseca",
+    "nat": "PRT",
+    "style": "Kanat Oyunu",
+    "wiki": "Paulo Fonseca",
+    "photo": "managers/por_sporting_cp.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "por_vitoria_de_guimara": {
+    "name": "Tiago Margarido",
+    "nat": "PRT",
+    "style": "Gegenpress",
+    "wiki": "Tiago Margarido",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "esp2_albacete": {
+    "name": "Raúl García",
+    "nat": "ESP",
+    "style": "Kontratak",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "esp2_almeria": {
+    "name": "Marc Pérez",
+    "nat": "ESP",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "esp2_andorra": {
+    "name": "Yvo Serrano",
+    "nat": null,
+    "style": "Kontratak",
+    "wiki": "Yvo Serrano",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "esp2_burgos": {
+    "name": "Daniel Gómez",
+    "nat": "ESP",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "esp2_cadiz": {
+    "name": "Alejandro Moreno",
+    "nat": "ESP",
+    "style": "Dengeli",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "esp2_castellon": {
+    "name": "Raúl Pérez",
+    "nat": "ESP",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "esp2_celta_fortuna": {
+    "name": "Fredi Álvarez",
+    "nat": "ESP",
+    "style": "Gegenpress",
+    "wiki": "Fredi Álvarez",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "esp2_ceuta": {
+    "name": "Sergio Torres",
+    "nat": "ESP",
+    "style": "Dengeli",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "esp2_cordoba": {
+    "name": "Daniel Gómez",
+    "nat": "ESP",
+    "style": "Gegenpress",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "esp2_eibar": {
+    "name": "Alejandro Hernández",
+    "nat": "ESP",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "esp2_eldense": {
+    "name": "Javi Calleja",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Javi Calleja",
+    "photo": "managers/esp2_eldense.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp2_girona": {
+    "name": "Quique Álvarez",
+    "nat": "ESP",
+    "style": "Kanat Oyunu",
+    "wiki": "Quique Álvarez",
+    "photo": "managers/esp2_girona.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp2_granada": {
+    "name": "Iker García",
+    "nat": "ESP",
+    "style": "Gegenpress",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "esp2_las_palmas": {
+    "name": "Marc Hernández",
+    "nat": "ESP",
+    "style": "Topa Sahip Olma",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "esp2_leganes": {
+    "name": "Diego Martínez",
+    "nat": "ESP",
+    "style": "Dengeli",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "esp2_mallorca": {
+    "name": "Alejandro Martínez",
+    "nat": "ESP",
+    "style": "Kontratak",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "esp2_oviedo": {
+    "name": "Raúl González",
+    "nat": null,
+    "style": "Topa Sahip Olma",
+    "wiki": "Raúl González Blanco",
+    "photo": "managers/esp2_oviedo.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp2_real_sociedad_b": {
+    "name": "Ion Ansotegi",
+    "nat": "ESP",
+    "style": "Topa Sahip Olma",
+    "wiki": "Ion Ansotegi",
+    "photo": "managers/esp2_real_sociedad_b.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp2_sabadell": {
+    "name": "Iker López",
+    "nat": "ESP",
+    "style": "Dengeli",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "esp2_sporting_gijon": {
+    "name": "Nicolás Larcamón",
+    "nat": "ARG",
+    "style": "Dengeli",
+    "wiki": "Nicolás Larcamón",
+    "photo": "managers/esp2_sporting_gijon.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "esp2_tenerife": {
+    "name": "Álvaro Moreno",
+    "nat": "ESP",
+    "style": "Gegenpress",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "esp2_valladolid": {
+    "name": "Álvaro Pérez",
+    "nat": "ESP",
+    "style": "Dengeli",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "itaw_como_1907": {
+    "name": "Selena Mazzantini",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Selena Mazzantini",
+    "rev": "2026-11-27T00:20:26Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "itaw_fc_como": {
+    "name": "Stefano Sottili",
+    "nat": null,
+    "style": "Kontratak",
+    "wiki": "Stefano Sottili",
+    "rev": "2026-11-26T17:12:53Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "itaw_inter_milan": {
+    "name": "Valentina Colombo",
+    "nat": "ITA",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "itaw_milan": {
+    "name": "Suzanne Bakker",
+    "nat": "NLD",
+    "style": "Topa Sahip Olma",
+    "wiki": "Suzanne Bakker",
+    "rev": "2026-11-26T20:57:09Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "itaw_fiorentina": {
+    "name": "Pablo Piñones Arce",
+    "nat": "SWE",
+    "style": "Dengeli",
+    "wiki": "Pablo Piñones Arce",
+    "rev": "2026-11-26T20:09:54Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "itaw_juventus": {
+    "name": "Isaac Guerrero",
+    "nat": null,
+    "style": "Topa Sahip Olma",
+    "wiki": "Isaac Guerrero",
+    "rev": "2026-11-28T11:15:46Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "itaw_lazio": {
+    "name": "Gianluca Grassadonia",
+    "nat": "ITA",
+    "style": "Dengeli",
+    "wiki": "Gianluca Grassadonia",
+    "rev": "2026-11-26T17:17:29Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "itaw_napoli": {
+    "name": "Alessandro Spugna",
+    "nat": "ITA",
+    "style": "Topa Sahip Olma",
+    "wiki": "Alessandro Spugna",
+    "rev": "2026-11-27T17:42:05Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "itaw_parma": {
+    "name": "Andrea Marino",
+    "nat": "ITA",
+    "style": "Kontratak",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "itaw_roma": {
+    "name": "Gianpiero Piovani",
+    "nat": "ITA",
+    "style": "Gegenpress",
+    "wiki": "Gianpiero Piovani",
+    "rev": "2026-11-26T21:00:10Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "itaw_sassuolo": {
+    "name": "Gian Loris Rossi",
+    "nat": null,
+    "style": "Dengeli",
+    "wiki": "Gian Loris Rossi",
+    "rev": "2026-11-26T20:36:43Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "itaw_ternana": {
+    "name": "Antonio Cincotta",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Antonio Cincotta",
+    "rev": "2026-11-27T00:20:30Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ita_atalanta": {
+    "name": "Maurizio Sarri",
+    "nat": "ITA",
+    "style": "Gegenpress",
+    "wiki": "Maurizio Sarri",
+    "rev": "2026-11-26T04:25:13Z",
+    "photo": "managers/ita_atalanta.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita_bologna": {
+    "name": "Raffaele Palladino",
+    "nat": "ITA",
+    "style": "Kontratak",
+    "wiki": "Raffaele Palladino",
+    "photo": "managers/ita_bologna.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita_cagliari": {
+    "name": "Fabio Pisacane",
+    "nat": "ITA",
+    "style": "Kontratak",
+    "wiki": "Fabio Pisacane",
+    "photo": "managers/ita_cagliari.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita_como": {
+    "name": "Cesc Fàbregas",
+    "nat": "ESP",
+    "style": "Dengeli",
+    "wiki": "Cesc Fàbregas",
+    "photo": "managers/ita_como.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita_fiorentina": {
+    "name": "Paolo Vanoli",
+    "nat": "ITA",
+    "style": "Gegenpress",
+    "wiki": "Paolo Vanoli",
+    "photo": "managers/ita_fiorentina.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita_frosinone": {
+    "name": "Massimiliano Alvini",
+    "nat": "ITA",
+    "style": "Topa Sahip Olma",
+    "wiki": "Massimiliano Alvini",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ita_genoa": {
+    "name": "Daniele De Rossi",
+    "nat": "ITA",
+    "style": "Kontratak",
+    "wiki": "Daniele De Rossi",
+    "rev": "2026-11-26T16:14:21Z",
+    "photo": "managers/ita_genoa.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita_inter_milan": {
+    "name": "Cristian Chivu",
+    "nat": "ROU",
+    "style": "Gegenpress",
+    "wiki": "Cristian Chivu",
+    "photo": "managers/ita_inter_milan.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita_juventus": {
+    "name": "Luciano Spalletti",
+    "nat": "ITA",
+    "style": "Kontratak",
+    "wiki": "Luciano Spalletti",
+    "photo": "managers/ita_juventus.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita_lazio": {
+    "name": "Gennaro Gattuso",
+    "nat": "ITA",
+    "style": "Kontratak",
+    "wiki": "Gennaro Gattuso",
+    "photo": "managers/ita_lazio.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita_lecce": {
+    "name": "Luca Ricci",
+    "nat": "ITA",
+    "style": "Topa Sahip Olma",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "ita_ac_milan": {
+    "name": "Ruben Amorim",
+    "nat": "PRT",
+    "style": "Kanat Oyunu",
+    "wiki": "Ruben Amorim",
+    "photo": "managers/ita_ac_milan.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita_monza": {
+    "name": "Ivan Jurić",
+    "nat": "HRV",
+    "style": "Dengeli",
+    "wiki": "Ivan Jurić",
+    "rev": "2026-12-06T02:52:15Z",
+    "photo": "managers/ita_monza.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita_napoli": {
+    "name": "Massimiliano Allegri",
+    "nat": "ITA",
+    "style": "Dengeli",
+    "wiki": "Massimiliano Allegri",
+    "photo": "managers/ita_napoli.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita_parma": {
+    "name": "Alberto Gilardino",
+    "nat": "ITA",
+    "style": "Topa Sahip Olma",
+    "wiki": "Alberto Gilardino",
+    "photo": "managers/ita_parma.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita_roma": {
+    "name": "Gian Piero Gasperini",
+    "nat": "ITA",
+    "style": "Gegenpress",
+    "wiki": "Gian Piero Gasperini",
+    "photo": "managers/ita_roma.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita_sassuolo": {
+    "name": "Roberto D'Aversa",
+    "nat": "ITA",
+    "style": "Dengeli",
+    "wiki": "Roberto D'Aversa",
+    "rev": "2026-11-26T05:42:27Z",
+    "photo": "managers/ita_sassuolo.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita_torino": {
+    "name": "Ignazio Abate",
+    "nat": "ITA",
+    "style": "Kanat Oyunu",
+    "wiki": "Ignazio Abate",
+    "photo": "managers/ita_torino.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita_udinese": {
+    "name": "Paolo Zanetti",
+    "nat": "ITA",
+    "style": "Kanat Oyunu",
+    "wiki": "Paolo Zanetti",
+    "photo": "managers/ita_udinese.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita_venezia": {
+    "name": "Davide Nicola",
+    "nat": "ITA",
+    "style": "Dengeli",
+    "wiki": "Davide Nicola",
+    "photo": "managers/ita_venezia.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita2_arezzo": {
+    "name": "Federico Esposito",
+    "nat": "ITA",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "ita2_ascoli": {
+    "name": "Davide Ricci",
+    "nat": "ITA",
+    "style": "Gegenpress",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "ita2_avellino": {
+    "name": "Andrea Bianchi",
+    "nat": "ITA",
+    "style": "Gegenpress",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "ita2_benevento": {
+    "name": "Lorenzo Conti",
+    "nat": "ITA",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "ita2_carrarese": {
+    "name": "Guido Pagliuca",
+    "nat": "ITA",
+    "style": "Gegenpress",
+    "wiki": "Guido Pagliuca",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ita2_catanzaro": {
+    "name": "Matteo Russo",
+    "nat": "ITA",
+    "style": "Kontratak",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "ita2_cesena": {
+    "name": "Matteo Conti",
+    "nat": "ITA",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "ita2_cremonese": {
+    "name": "Fabio Pecchia",
+    "nat": "ITA",
+    "style": "Topa Sahip Olma",
+    "wiki": "Fabio Pecchia",
+    "photo": "managers/ita2_cremonese.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita2_empoli": {
+    "name": "Matteo Andreoletti",
+    "nat": "ITA",
+    "style": "Dengeli",
+    "wiki": "Matteo Andreoletti",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ita2_juve_stabia": {
+    "name": "Pietro De Giorgio",
+    "nat": "ITA",
+    "style": "Kontratak",
+    "wiki": "Pietro De Giorgio",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ita2_mantova": {
+    "name": "Francesco Modesto",
+    "nat": "ITA",
+    "style": "Gegenpress",
+    "wiki": "Francesco Modesto",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ita2_modena": {
+    "name": "Daniele Galloppa",
+    "nat": "ITA",
+    "style": "Dengeli",
+    "wiki": "Daniele Galloppa",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ita2_padova": {
+    "name": "Niccolò Moretti",
+    "nat": "ITA",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "ita2_palermo": {
+    "name": "Filippo Inzaghi",
+    "nat": "ITA",
+    "style": "Kontratak",
+    "wiki": "Filippo Inzaghi",
+    "photo": "managers/ita2_palermo.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita2_pisa": {
+    "name": "Paolo Bianco",
+    "nat": "ITA",
+    "style": "Topa Sahip Olma",
+    "wiki": "Paolo Bianco",
+    "photo": "managers/ita2_pisa.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "ita2_sampdoria": {
+    "name": "Luca D'Angelo",
+    "nat": "ITA",
+    "style": "Topa Sahip Olma",
+    "wiki": "Luca D'Angelo",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ita2_virtus_entella": {
+    "name": "Andrea Chiappella",
+    "nat": "ITA",
+    "style": "Dengeli",
+    "wiki": "Andrea Chiappella",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "ita2_sudtirol": {
+    "name": "Marco Colombo",
+    "nat": "ITA",
+    "style": "Kontratak",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "ita2_verona": {
+    "name": "Tommaso Romano",
+    "nat": "ITA",
+    "style": "Gegenpress",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "ita2_vicenza": {
+    "name": "Luca Marino",
+    "nat": "ITA",
+    "style": "Gegenpress",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr1_antalyaspor": {
+    "name": "Osman Özköylü",
+    "nat": "TUR",
+    "style": "Kontratak",
+    "wiki": "Osman Özköylü",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr1_bandirmaspor": {
+    "name": "Ertuğrul Arslan",
+    "nat": "TUR",
+    "style": "Kontratak",
+    "wiki": "Ertuğrul Arslan",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr1_batman_petrolspor": {
+    "name": "Selçuk Şahin",
+    "nat": "TUR",
+    "style": "Gegenpress",
+    "wiki": "Selçuk Şahin (footballer, born 1981)",
+    "photo": "managers/tr1_batman_petrolspor.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "tr1_bodrum": {
+    "name": "Onur Uçar",
+    "nat": "TUR",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr1_boluspor": {
+    "name": "Mustapha Yatabaré",
+    "nat": "MLI",
+    "style": "Kanat Oyunu",
+    "wiki": "Mustapha Yatabaré",
+    "photo": "managers/tr1_boluspor.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "tr1_bursaspor": {
+    "name": "Mustafa Er",
+    "nat": "TUR",
+    "style": "Kanat Oyunu",
+    "wiki": "Mustafa Er",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr1_esenler_erokspor": {
+    "name": "Hikmet Karaman",
+    "nat": "TUR",
+    "style": "Kanat Oyunu",
+    "wiki": "Hikmet Karaman",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr1_fatih_karagumruk": {
+    "name": "Salvatore Bocchetti",
+    "nat": "ITA",
+    "style": "Gegenpress",
+    "wiki": "Salvatore Bocchetti",
+    "photo": "managers/tr1_fatih_karagumruk.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "tr1_igdir": {
+    "name": "Barış Karaca",
+    "nat": "TUR",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr1_istanbulspor": {
+    "name": "Özer Hurmacı",
+    "nat": "TUR",
+    "style": "Kontratak",
+    "wiki": "Özer Hurmacı",
+    "photo": "managers/tr1_istanbulspor.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "tr1_kayserispor": {
+    "name": "Atila Gerin",
+    "nat": null,
+    "style": "Gegenpress",
+    "wiki": "Atila Gerin",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr1_keciorengucu": {
+    "name": "Osman Zeki Korkmaz",
+    "nat": "TUR",
+    "style": "Kanat Oyunu",
+    "wiki": "Osman Zeki Korkmaz",
+    "photo": "managers/tr1_keciorengucu.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "tr1_manisa": {
+    "name": "Hakan Demir",
+    "nat": "TUR",
+    "style": "Kontratak",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr1_mardin_1969": {
+    "name": "Ivaylo Petev",
+    "nat": "BGR",
+    "style": "Dengeli",
+    "wiki": "Ivaylo Petev",
+    "photo": "managers/tr1_mardin_1969.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "tr1_muglaspor": {
+    "name": "Yalçın Koşukavak",
+    "nat": "TUR",
+    "style": "Gegenpress",
+    "wiki": "Yalçın Koşukavak",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr1_pendikspor": {
+    "name": "Murat Şahin",
+    "nat": "TUR",
+    "style": "Dengeli",
+    "wiki": "Murat Şahin",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr1_sariyer": {
+    "name": "Umut Eskiköy",
+    "nat": null,
+    "style": "Gegenpress",
+    "wiki": "Umut Eskiköy",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr1_sivasspor": {
+    "name": "Çağdaş Çavuş",
+    "nat": null,
+    "style": "Topa Sahip Olma",
+    "wiki": "Çağdaş Çavuş",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr1_umraniyespor": {
+    "name": "Bülent Bölükbaşı",
+    "nat": "TUR",
+    "style": "Gegenpress",
+    "wiki": "Bülent Bölükbaşı",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr1_vanspor": {
+    "name": "Rafael Urazbakhtin",
+    "nat": "KAZ",
+    "style": "Kontratak",
+    "wiki": "Rafael Urazbakhtin",
+    "rev": "2026-12-02T11:35:13Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr2b_68_aksaray": {
+    "name": "Can Balcı",
+    "nat": "TUR",
+    "style": "Gegenpress",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr2b_adana_demirspor": {
+    "name": "Volkan Bekiroğlu",
+    "nat": "TUR",
+    "style": "Topa Sahip Olma",
+    "wiki": "Volkan Bekiroğlu",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr2b_aliaga": {
+    "name": "Rüzgar Erdoğan",
+    "nat": "TUR",
+    "style": "Topa Sahip Olma",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr2b_ankaraspor": {
+    "name": "Olcay Şahan",
+    "nat": "TUR",
+    "style": "Dengeli",
+    "wiki": "Olcay Şahan",
+    "photo": "managers/tr2b_ankaraspor.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "tr2b_arnavutkoy_bld": {
+    "name": "Recep Kılıç",
+    "nat": "TUR",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr2b_corluspor_1947": {
+    "name": "Ahmet Yavuz",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Ahmet Yavuz",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr2b_elazigspor": {
+    "name": "Mustafa Sarıgül",
+    "nat": "TUR",
+    "style": "Topa Sahip Olma",
+    "wiki": "Mustafa Sarıgül",
+    "photo": "managers/tr2b_elazigspor.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "tr2b_kastamonuspor": {
+    "name": "Can Erdoğan",
+    "nat": "TUR",
+    "style": "Dengeli",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr2b_gebze_sk": {
+    "name": "Kutay Işık",
+    "nat": "TUR",
+    "style": "Topa Sahip Olma",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr2b_hatayspor": {
+    "name": "Akan Karasu",
+    "nat": null,
+    "style": "Topa Sahip Olma",
+    "wiki": "Akan Karasu",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr2b_isparta_32": {
+    "name": "Koray Öztürk",
+    "nat": "TUR",
+    "style": "Dengeli",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr2b_inegol_kafkas": {
+    "name": "Koray Karaca",
+    "nat": "TUR",
+    "style": "Gegenpress",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr2b_sanliurfaspor": {
+    "name": "Ahmet Yıldırım",
+    "nat": "TUR",
+    "style": "Kanat Oyunu",
+    "wiki": "Ahmet Yıldırım",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr2b_menemen": {
+    "name": "Recep Yavuz",
+    "nat": "TUR",
+    "style": "Topa Sahip Olma",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr2b_erbaaspor": {
+    "name": "Berk Gök",
+    "nat": "TUR",
+    "style": "Dengeli",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr2b_musspor": {
+    "name": "Ömer Gök",
+    "nat": "TUR",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr2b_sebat_genclik": {
+    "name": "Berk Çetin",
+    "nat": "TUR",
+    "style": "Topa Sahip Olma",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr2b_somaspor": {
+    "name": "Burhanettin Basatemür",
+    "nat": null,
+    "style": "Gegenpress",
+    "wiki": "Burhanettin Basatemür",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr2k_12_bingolspor": {
+    "name": "Kutay Tekin",
+    "nat": "TUR",
+    "style": "Dengeli",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr2k_1461_trabzon": {
+    "name": "Fikret Acuner",
+    "nat": null,
+    "style": "Gegenpress",
+    "wiki": "Fikret Acuner",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr2k_52_orduspor": {
+    "name": "Bülent Yenihayat",
+    "nat": null,
+    "style": "Kontratak",
+    "wiki": "Bülent Yenihayat",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr2k_adana_01": {
+    "name": "Furkan Kocabaş",
+    "nat": "TUR",
+    "style": "Topa Sahip Olma",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr2k_ankara_demirspor": {
+    "name": "Bülent Akan",
+    "nat": null,
+    "style": "Gegenpress",
+    "wiki": "Bülent Akan",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr2k_beyoglu_yeni_carsi": {
+    "name": "Kerem Doğan",
+    "nat": "TUR",
+    "style": "Kontratak",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr2k_erzincanspor": {
+    "name": "Eren Sarı",
+    "nat": "TUR",
+    "style": "Gegenpress",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr2k_fethiyespor": {
+    "name": "Selahaddin Dinçel",
+    "nat": null,
+    "style": "Kontratak",
+    "wiki": "Selahaddin Dinçel",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr2k_inegolspor": {
+    "name": "Cüneyt Biçer",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Cüneyt Biçer",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr2k_iskenderunspor": {
+    "name": "Efe Şahin",
+    "nat": "TUR",
+    "style": "Kontratak",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr2k_kahramanmaras_isti": {
+    "name": "Enes Coşkun",
+    "nat": "TUR",
+    "style": "Dengeli",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr2k_karacabey_belediye": {
+    "name": "Tahsin Tam",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Tahsin Tam",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr2k_kirklarelispor": {
+    "name": "Bilgin Erdem",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Bilgin Erdem",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr2k_kutahyaspor": {
+    "name": "Polat Çetin",
+    "nat": null,
+    "style": "Topa Sahip Olma",
+    "wiki": "Polat Çetin",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr2k_mke_ankaragucu": {
+    "name": "Recep Karatepe",
+    "nat": null,
+    "style": "Gegenpress",
+    "wiki": "Recep Karatepe",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "tr2k_sakaryaspor": {
+    "name": "Ömer Işık",
+    "nat": "TUR",
+    "style": "Dengeli",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "tr2k_serikspor": {
+    "name": "Yusuf Şimşek",
+    "nat": "TUR",
+    "style": "Topa Sahip Olma",
+    "wiki": "Yusuf Şimşek",
+    "photo": "managers/tr2k_serikspor.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "turw_1207_antalya": {
+    "name": "Didem Yıldız",
+    "nat": "TUR",
+    "style": "Gegenpress",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "turw_amed": {
+    "name": "Cemal Cengizoğlu",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Cemal Cengizoğlu",
+    "rev": "2026-11-26T20:30:43Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "turw_abb_fomget": {
+    "name": "Barış Yıldırım",
+    "nat": "TUR",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "turw_giresun_sanayi": {
+    "name": "Cansu Demir",
+    "nat": "TUR",
+    "style": "Topa Sahip Olma",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "turw_hakkarigucu": {
+    "name": "Ayşe Eroğlu",
+    "nat": "TUR",
+    "style": "Dengeli",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "turw_haymana": {
+    "name": "Sena Uysal",
+    "nat": "TUR",
+    "style": "Kanat Oyunu",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "turw_kayseri": {
+    "name": "Enes Karakaya",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Enes Karakaya",
+    "rev": "2026-12-03T14:22:16Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "turw_trabzonspor": {
+    "name": "Özlem Önder",
+    "nat": null,
+    "style": "Kontratak",
+    "wiki": "Özlem Önder",
+    "rev": "2026-12-03T10:07:32Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "turw_unye_kadin": {
+    "name": "Muhammet Kışla",
+    "nat": null,
+    "style": "Kontratak",
+    "wiki": "Muhammet Kışla",
+    "rev": "2026-11-30T06:12:51Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "turw_yuksekova": {
+    "name": "Yusuf Güneş",
+    "nat": "TUR",
+    "style": "Kontratak",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "turw_bakirkoy": {
+    "name": "Göksel Aşan",
+    "nat": null,
+    "style": "Kontratak",
+    "wiki": "Göksel Aşan",
+    "rev": "2026-11-27T00:51:30Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "turw_besiktas": {
+    "name": "Didem Karagenç",
+    "nat": "TUR",
+    "style": "Kontratak",
+    "wiki": "Didem Karagenç",
+    "rev": "2026-11-26T19:59:26Z",
+    "photo": "managers/turw_besiktas.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "turw_sile_bilgidoga": {
+    "name": "Taha Kılıç",
+    "nat": "TUR",
+    "style": "Gegenpress",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "turw_fenerbahce": {
+    "name": "Gökhan Bozkaya",
+    "nat": "TUR",
+    "style": "Topa Sahip Olma",
+    "wiki": "Gökhan Bozkaya",
+    "rev": "2026-11-28T07:10:21Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "turw_galatasaray": {
+    "name": "Şaban Uzun",
+    "nat": null,
+    "style": "Dengeli",
+    "wiki": "Şaban Uzun",
+    "rev": "2026-11-27T09:00:50Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "turw_sultanbeyli_gucu": {
+    "name": "Merve Taş",
+    "nat": "TUR",
+    "style": "Gegenpress",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "engw2_bristol_city": {
+    "name": "Charlotte Healy",
+    "nat": null,
+    "style": "Topa Sahip Olma",
+    "wiki": "Charlotte Healy",
+    "rev": "2026-11-30T16:03:07Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "engw2_burnley": {
+    "name": "Jackie Bachteler",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Jackie Bachteler",
+    "rev": "2026-11-26T19:30:30Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "engw2_durham": {
+    "name": "Willie Kirk",
+    "nat": "GBR",
+    "style": "Kanat Oyunu",
+    "wiki": "Willie Kirk",
+    "rev": "2026-11-26T18:41:25Z",
+    "photo": "managers/engw2_durham.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "engw2_leicester_city": {
+    "name": "Rick Passmoor",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Rick Passmoor",
+    "rev": "2026-11-26T15:23:03Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "engw2_ipswich_town": {
+    "name": "David Wright",
+    "nat": "GBR",
+    "style": "Gegenpress",
+    "wiki": "David Wright (English footballer)",
+    "rev": "2026-11-27T12:03:59Z",
+    "photo": "managers/engw2_ipswich_town.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "engw2_newcastle_united": {
+    "name": "Tanya Oxtoby",
+    "nat": "AUS",
+    "style": "Topa Sahip Olma",
+    "wiki": "Tanya Oxtoby",
+    "rev": "2026-12-02T01:17:14Z",
+    "photo": "managers/engw2_newcastle_united.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "engw2_nottingham_forest": {
+    "name": "Tom Mallinson",
+    "nat": null,
+    "style": "Kanat Oyunu",
+    "wiki": "Tom Mallinson",
+    "rev": "2026-11-26T13:03:15Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "engw2_sheffield_united": {
+    "name": "Stephen Healy",
+    "nat": null,
+    "style": "Kontratak",
+    "wiki": "Stephen Healy",
+    "rev": "2026-11-26T20:02:40Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "engw2_southampton": {
+    "name": "Jamie Lloyd Davies",
+    "nat": null,
+    "style": "Kontratak",
+    "wiki": "Jamie Lloyd Davies",
+    "rev": "2026-11-26T20:13:42Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "engw2_sunderland": {
+    "name": "Melanie Reay",
+    "nat": "GBR",
+    "style": "Gegenpress",
+    "wiki": "Melanie Reay",
+    "rev": "2026-11-26T06:38:10Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "engw2_watford": {
+    "name": "Renée Hector",
+    "nat": null,
+    "style": "Gegenpress",
+    "wiki": "Renée Hector",
+    "rev": "2026-11-27T11:07:50Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "engw2_wolverhampton": {
+    "name": "Daniel McNamara",
+    "nat": null,
+    "style": "Topa Sahip Olma",
+    "wiki": "Daniel McNamara",
+    "rev": "2026-11-26T15:32:34Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "engw_aston_villa": {
+    "name": "Brian Sørensen",
+    "nat": "DNK",
+    "style": "Dengeli",
+    "wiki": "Brian Sørensen",
+    "rev": "2026-11-27T10:18:38Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "engw_birmingham_city": {
+    "name": "Amy Merricks",
+    "nat": null,
+    "style": "Topa Sahip Olma",
+    "wiki": "Amy Merricks",
+    "rev": "2026-12-04T06:08:15Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "engw_brighton_hove_albi": {
+    "name": "Lewis Walker",
+    "nat": "ENG",
+    "style": "Gegenpress",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  },
+  "engw_everton": {
+    "name": "Scott Phelan",
+    "nat": "GBR",
+    "style": "Kanat Oyunu",
+    "wiki": "Scott Phelan",
+    "rev": "2026-11-26T08:01:29Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "engw_liverpool": {
+    "name": "Gareth Taylor",
+    "nat": "GBR",
+    "style": "Gegenpress",
+    "wiki": "Gareth Taylor",
+    "rev": "2026-12-04T07:17:26Z",
+    "photo": "managers/engw_liverpool.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "engw_manchester_city": {
+    "name": "Andrée Jeglertz",
+    "nat": "SWE",
+    "style": "Kanat Oyunu",
+    "wiki": "Andrée Jeglertz",
+    "rev": "2026-11-26T11:57:27Z",
+    "photo": "managers/engw_manchester_city.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "engw_manchester_united": {
+    "name": "Eva Olid",
+    "nat": "ESP",
+    "style": "Gegenpress",
+    "wiki": "Eva Olid",
+    "rev": "2026-11-26T20:53:40Z",
+    "photo": "managers/engw_manchester_united.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "engw_arsenal": {
+    "name": "Melissa Clarke-Reed",
+    "nat": null,
+    "style": "Kontratak",
+    "wiki": "Melissa Phillips",
+    "rev": "2026-11-27T17:16:10Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "engw_charlton_athletic": {
+    "name": "Karen Hills",
+    "nat": "GBR",
+    "style": "Gegenpress",
+    "wiki": "Karen Hills (footballer)",
+    "rev": "2026-11-26T06:41:28Z",
+    "photo": "managers/engw_charlton_athletic.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "engw_chelsea": {
+    "name": "Sonia Bompastor",
+    "nat": "FRA",
+    "style": "Dengeli",
+    "wiki": "Sonia Bompastor",
+    "rev": "2026-11-26T07:12:40Z",
+    "photo": "managers/engw_chelsea.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "engw_crystal_palace": {
+    "name": "Jo Potter",
+    "nat": "GBR",
+    "style": "Topa Sahip Olma",
+    "wiki": "Jo Potter",
+    "rev": "2026-11-27T15:36:00Z",
+    "photo": null,
+    "verified": false,
+    "source": "wikipedia"
+  },
+  "engw_london_city_liones": {
+    "name": "Eder Maestre",
+    "nat": null,
+    "style": "Topa Sahip Olma",
+    "wiki": "Eder Maestre",
+    "rev": "2026-12-05T00:04:40Z",
+    "photo": "managers/engw_london_city_liones.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "engw_tottenham_hotspur": {
+    "name": "Martin Ho",
+    "nat": "GBR",
+    "style": "Kontratak",
+    "wiki": "Martin Ho",
+    "rev": "2026-11-26T18:10:53Z",
+    "photo": "managers/engw_tottenham_hotspur.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "engw_west_ham_united": {
+    "name": "Rita Guarino",
+    "nat": "ITA",
+    "style": "Kanat Oyunu",
+    "wiki": "Rita Guarino",
+    "rev": "2026-11-26T13:05:31Z",
+    "photo": "managers/engw_west_ham_united.webp",
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "tr2k_altinordu": {
+    "name": "Deniz Altun",
+    "nat": "TUR",
+    "style": "Topa Sahip Olma",
+    "photo": null,
+    "verified": false,
+    "source": "generated"
+  }
+}
